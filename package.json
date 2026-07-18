@@ -1,0 +1,19 @@
+{
+  "name": "waterbuddy",
+  "version": "1.0.0",
+  "description": "A pixel-art buddy that walks into the corner of your screen once an hour to remind you to drink water.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:41729/git/adithimaheshrs/waterbuddy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^32.0.0"
+  }
+}

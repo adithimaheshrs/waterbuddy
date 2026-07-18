@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: file:;" />
+  <link rel="stylesheet" href="style.css" />
+  <title>WaterBuddy</title>
+</head>
+<body>
+  <div id="stage">
+    <div id="bubble">
+      <p id="bubble-text">Time to hydrate! 💧</p>
+      <div id="bubble-actions">
+        <button id="btn-drank" type="button">I drank water</button>
+        <button id="btn-snooze" type="button">Snooze</button>
+      </div>
+    </div>
+    <div id="character-wrap">
+      <img id="character-img" src="../assets/buddy.png" alt="" />
+      <canvas id="character-canvas" width="40" height="48"></canvas>
+      <div id="mood-badge"></div>
+      <div id="sparkles">
+        <span>✨</span><span>✨</span><span>✨</span>
+      </div>
+    </div>
+  </div>
+  <script src="sprite.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
