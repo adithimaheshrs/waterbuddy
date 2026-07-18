@@ -26,6 +26,7 @@
     characterImg.classList.add('hidden');
     canvas.classList.add('active');
   });
+  characterImg.src = '../assets/buddy.png'; 
 
   let currentState = 'hidden';
   let walkTimer = null;
